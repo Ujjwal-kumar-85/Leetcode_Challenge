@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0064-minimum-path-sum) |
 | [0118-pascals-triangle](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0118-pascals-triangle) |
 | [0136-single-number](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0136-single-number) |
+| [0200-number-of-islands](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0322-coin-change) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -64,11 +65,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0064-minimum-path-sum](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0064-minimum-path-sum) |
+| [0200-number-of-islands](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0200-number-of-islands) |
 | [0741-cherry-pickup](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0741-cherry-pickup) |
 | [0931-minimum-falling-path-sum](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0931-minimum-falling-path-sum) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0547-number-of-provinces) |
 ## Knapsack Problem
@@ -101,10 +104,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0547-number-of-provinces) |
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0547-number-of-provinces) |
 ## Graph Theory
 |  |
