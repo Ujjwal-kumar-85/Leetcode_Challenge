@@ -1,26 +1,44 @@
+import java.util.*;
+
 class Solution {
     public int[][] floodFill(int[][] image, int sr, int sc, int color) {
         int m = image.length;
         int n = image[0].length;
+
         int og = image[sr][sc];
-        if(color == og) return image;
 
-        dfs(image, sr, sc, color, og);
+        if (og == color) {
+            return image;
+        }
 
-        return image;
-    }
-    void dfs(int[][] image, int sr, int sc, int color, int og){
-        int m = image.length;
-        int n = image[0].length;
+        Queue<int[]> q = new LinkedList<>();
 
-        if (sr < 0 || sc < 0 || sr >= m || sc >= n || image[sr][sc] != og)
-            return;
-        
+        q.add(new int[]{sr, sc});
         image[sr][sc] = color;
 
-        dfs(image, sr + 1, sc, color, og);
-        dfs(image, sr - 1, sc, color, og);
-        dfs(image, sr, sc + 1, color, og);
-        dfs(image, sr, sc - 1, color, og);
+        int[] dx = {0, 0, -1, 1};
+        int[] dy = {-1, 1, 0, 0};
+
+        while (!q.isEmpty()) {
+            int[] cell = q.poll();
+
+            int x = cell[0];
+            int y = cell[1];
+
+            for (int k = 0; k < 4; k++) {
+                int nx = x + dx[k];
+                int ny = y + dy[k];
+
+                if (nx >= 0 && nx < m &&
+                    ny >= 0 && ny < n &&
+                    image[nx][ny] == og) {
+
+                    image[nx][ny] = color;
+                    q.add(new int[]{nx, ny});
+                }
+            }
+        }
+
+        return image;
     }
 }
