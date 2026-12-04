@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -124,4 +125,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0547-number-of-provinces) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
