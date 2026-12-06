@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0069-sqrtx) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Sorting
 |  |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0069-sqrtx) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -129,4 +131,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/3884-first-matching-character-from-both-ends) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
