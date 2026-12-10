@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0064-minimum-path-sum) |
 | [0118-pascals-triangle](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0118-pascals-triangle) |
 | [0136-single-number](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0136-single-number) |
+| [0164-maximum-gap](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0164-maximum-gap) |
 | [0200-number-of-islands](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0322-coin-change) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0164-maximum-gap](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0164-maximum-gap) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Math
@@ -138,4 +140,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0069-sqrtx) |
+## Bucket Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0164-maximum-gap) |
+## Radix Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0164-maximum-gap) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0164-maximum-gap) |
 <!---LeetCode Topics End-->
