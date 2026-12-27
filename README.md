@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -152,4 +154,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/0164-maximum-gap) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/Ujjwal-kumar-85/Leetcode_Challenge/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
